@@ -1,0 +1,1257 @@
+{
+  "title": "Source ASNs",
+  "dateFrom": "2026-12-30T04:06:37.000Z",
+  "dateTo": "2026-12-30T06:27:37.000Z",
+  "data": [
+    {
+      "Name": "Reliance Jio Infocomm Limited (AS55836)",
+      "Value": 14677777,
+      "Share": 0.048352
+    },
+    {
+      "Name": "Bharti Airtel Ltd. AS for GPRS Service (AS45609)",
+      "Value": 10175247,
+      "Share": 0.03352
+    },
+    {
+      "Name": "Turk Telekomunikasyon Anonim Sirketi (AS9121)",
+      "Value": 6663119,
+      "Share": 0.02195
+    },
+    {
+      "Name": "VNPT Corp (AS45899)",
+      "Value": 6099441,
+      "Share": 0.020093
+    },
+    {
+      "Name": "PJSC Rostelecom (AS12389)",
+      "Value": 5316645,
+      "Share": 0.017514
+    },
+    {
+      "Name": "Comcast Cable Communications, LLC (AS7922)",
+      "Value": 4854270,
+      "Share": 0.015991
+    },
+    {
+      "Name": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM (AS36903)",
+      "Value": 4211177,
+      "Share": 0.013873
+    },
+    {
+      "Name": "Pakistan Telecommunication Company Limited (AS17557)",
+      "Value": 4115058,
+      "Share": 0.013556
+    },
+    {
+      "Name": "Cyber Internet Services (Pvt) Ltd. (AS9541)",
+      "Value": 4106255,
+      "Share": 0.013527
+    },
+    {
+      "Name": "Viettel Group (AS7552)",
+      "Value": 3902411,
+      "Share": 0.012855
+    },
+    {
+      "Name": "Saudi Telecom Company JSC (AS39891)",
+      "Value": 3205245,
+      "Share": 0.010559
+    },
+    {
+      "Name": "Saudi Telecom Company JSC (AS25019)",
+      "Value": 3098208,
+      "Share": 0.010206
+    },
+    {
+      "Name": "AT&T Enterprises, LLC (AS7018)",
+      "Value": 3042787,
+      "Share": 0.010024
+    },
+    {
+      "Name": "Philippine Long Distance Telephone Company (AS9299)",
+      "Value": 2939005,
+      "Share": 0.009682
+    },
+    {
+      "Name": "Claro NXT Telecomunicacoes Ltda (AS28573)",
+      "Value": 2903842,
+      "Share": 0.009566
+    },
+    {
+      "Name": "TM TECHNOLOGY SERVICES SDN. BHD. (AS4788)",
+      "Value": 2697283,
+      "Share": 0.008885
+    },
+    {
+      "Name": "Converge ICT Solutions Inc. (AS17639)",
+      "Value": 2663586,
+      "Share": 0.008774
+    },
+    {
+      "Name": "Telecom Algeria (AS36947)",
+      "Value": 2649017,
+      "Share": 0.008726
+    },
+    {
+      "Name": "Verizon Business (AS701)",
+      "Value": 2359762,
+      "Share": 0.007774
+    },
+    {
+      "Name": "MEDITELECOM (AS36925)",
+      "Value": 2280601,
+      "Share": 0.007513
+    },
+    {
+      "Name": "PT. Telekomunikasi Selular (AS23693)",
+      "Value": 2152251,
+      "Share": 0.00709
+    },
+    {
+      "Name": "Space Exploration Technologies Corporation (AS14593)",
+      "Value": 2003595,
+      "Share": 0.0066
+    },
+    {
+      "Name": "Bharti Airtel Ltd., Telemedia Services (AS24560)",
+      "Value": 1908706,
+      "Share": 0.006288
+    },
+    {
+      "Name": "TE-AS (AS8452)",
+      "Value": 1905137,
+      "Share": 0.006276
+    },
+    {
+      "Name": "Earthlink Telecommunications Equipment Trading & Services DMCC (AS199739)",
+      "Value": 1869585,
+      "Share": 0.006159
+    },
+    {
+      "Name": "Globe Telecoms (AS4775)",
+      "Value": 1787373,
+      "Share": 0.005888
+    },
+    {
+      "Name": "Wana Corporate (AS36884)",
+      "Value": 1776254,
+      "Share": 0.005851
+    },
+    {
+      "Name": "JPL /LDI IP TRANSIT (AS45669)",
+      "Value": 1680979,
+      "Share": 0.005538
+    },
+    {
+      "Name": "PT Telekomunikasi Indonesia (AS7713)",
+      "Value": 1674273,
+      "Share": 0.005515
+    },
+    {
+      "Name": "T-Mobile USA, Inc. (AS21928)",
+      "Value": 1655594,
+      "Share": 0.005454
+    },
+    {
+      "Name": "Vodafone Idea Ltd (AS38266)",
+      "Value": 1581344,
+      "Share": 0.005209
+    },
+    {
+      "Name": "Mobile Telecommunication Company Saudi Arabia Joint-Stock company (AS43766)",
+      "Value": 1576527,
+      "Share": 0.005193
+    },
+    {
+      "Name": "FPT Telecom Company (AS18403)",
+      "Value": 1565879,
+      "Share": 0.005158
+    },
+    {
+      "Name": "Etihad Etisalat, a joint stock company (AS35819)",
+      "Value": 1535568,
+      "Share": 0.005059
+    },
+    {
+      "Name": "Superonline Iletisim Hizmetleri A.S. (AS34984)",
+      "Value": 1512137,
+      "Share": 0.004981
+    },
+    {
+      "Name": "Ethio Telecom (AS24757)",
+      "Value": 1335246,
+      "Share": 0.004399
+    },
+    {
+      "Name": "TELEFÔNICA BRASIL S.A (AS26599)",
+      "Value": 1265937,
+      "Share": 0.00417
+    },
+    {
+      "Name": "TELEFÔNICA BRASIL S.A (AS27699)",
+      "Value": 1246088,
+      "Share": 0.004105
+    },
+    {
+      "Name": "JSC Kazakhtelecom (AS9198)",
+      "Value": 1229783,
+      "Share": 0.004051
+    },
+    {
+      "Name": "DiGi Telecommunications Sdn. Bhd. (AS4818)",
+      "Value": 1228728,
+      "Share": 0.004048
+    },
+    {
+      "Name": "Cox Communications, LLC (AS22773)",
+      "Value": 1118920,
+      "Share": 0.003686
+    },
+    {
+      "Name": "AIS Fibre (AS133481)",
+      "Value": 1112167,
+      "Share": 0.003664
+    },
+    {
+      "Name": "National Internet Backbone (AS9829)",
+      "Value": 1092127,
+      "Share": 0.003598
+    },
+    {
+      "Name": "British Telecommunications Limited (AS2856)",
+      "Value": 1048138,
+      "Share": 0.003453
+    },
+    {
+      "Name": "CMPak Limited (AS59257)",
+      "Value": 1037409,
+      "Share": 0.003417
+    },
+    {
+      "Name": "True Online (AS17552)",
+      "Value": 1005134,
+      "Share": 0.003311
+    },
+    {
+      "Name": "Binariang Berhad (AS9534)",
+      "Value": 1000801,
+      "Share": 0.003297
+    },
+    {
+      "Name": "Virgin Media Limited (AS5089)",
+      "Value": 939054,
+      "Share": 0.003093
+    },
+    {
+      "Name": "Hulum Almustakbal Company for Communication Engineering and Services Ltd (AS203214)",
+      "Value": 933413,
+      "Share": 0.003075
+    },
+    {
+      "Name": "\"Uzbektelekom\" Joint Stock Company (AS8193)",
+      "Value": 922160,
+      "Share": 0.003038
+    },
+    {
+      "Name": "Vodafone Idea Ltd (AS45271)",
+      "Value": 915289,
+      "Share": 0.003015
+    },
+    {
+      "Name": "Advanced Wireless Network Company Limited (AS138524)",
+      "Value": 908383,
+      "Share": 0.002992
+    },
+    {
+      "Name": "Charter Communications LLC (AS20115)",
+      "Value": 854621,
+      "Share": 0.002815
+    },
+    {
+      "Name": "Telecel S.A. (AS23201)",
+      "Value": 845648,
+      "Share": 0.002786
+    },
+    {
+      "Name": "Orange S.A. (AS3215)",
+      "Value": 831594,
+      "Share": 0.002739
+    },
+    {
+      "Name": "Emirates Integrated Telecommunications Company PJSC (AS15802)",
+      "Value": 820261,
+      "Share": 0.002702
+    },
+    {
+      "Name": "Vodafone GmbH (AS3209)",
+      "Value": 780084,
+      "Share": 0.00257
+    },
+    {
+      "Name": "PJSC \"Vimpelcom\" (AS8402)",
+      "Value": 778902,
+      "Share": 0.002566
+    },
+    {
+      "Name": "Free SAS (AS12322)",
+      "Value": 774713,
+      "Share": 0.002552
+    },
+    {
+      "Name": "Deutsche Telekom AG (AS3320)",
+      "Value": 767546,
+      "Share": 0.002528
+    },
+    {
+      "Name": "TOPNET (AS37705)",
+      "Value": 764463,
+      "Share": 0.002518
+    },
+    {
+      "Name": "Nayatel (Pvt) Ltd (AS23674)",
+      "Value": 763108,
+      "Share": 0.002514
+    },
+    {
+      "Name": "Verizon Business (AS5650)",
+      "Value": 751023,
+      "Share": 0.002474
+    },
+    {
+      "Name": "PT. Eka Mas Republik (AS63859)",
+      "Value": 742691,
+      "Share": 0.002447
+    },
+    {
+      "Name": "GVA Cote d'Ivoire SAS (AS36924)",
+      "Value": 735245,
+      "Share": 0.002422
+    },
+    {
+      "Name": "TOT Public Company Limited (AS23969)",
+      "Value": 726075,
+      "Share": 0.002392
+    },
+    {
+      "Name": "Bouygues Telecom SA (AS5410)",
+      "Value": 723608,
+      "Share": 0.002384
+    },
+    {
+      "Name": "V tal (AS7738)",
+      "Value": 709520,
+      "Share": 0.002337
+    },
+    {
+      "Name": "TELEFÔNICA BRASIL S.A (AS18881)",
+      "Value": 699150,
+      "Share": 0.002303
+    },
+    {
+      "Name": "Republican Unitary Telecommunication Enterprise Beltelecom (AS6697)",
+      "Value": 697661,
+      "Share": 0.002298
+    },
+    {
+      "Name": "Verizon Business (AS6167)",
+      "Value": 687421,
+      "Share": 0.002265
+    },
+    {
+      "Name": "Safaricom Limited (AS33771)",
+      "Value": 682053,
+      "Share": 0.002247
+    },
+    {
+      "Name": "Dimension Data (AS20011)",
+      "Value": 675276,
+      "Share": 0.002225
+    },
+    {
+      "Name": "Bell Canada (AS577)",
+      "Value": 672254,
+      "Share": 0.002215
+    },
+    {
+      "Name": "PALTEL Autonomous System (AS12975)",
+      "Value": 666250,
+      "Share": 0.002195
+    },
+    {
+      "Name": "OOREDOO TUNISIE SA (AS37693)",
+      "Value": 661530,
+      "Share": 0.002179
+    },
+    {
+      "Name": "Cable Onda (AS18809)",
+      "Value": 640316,
+      "Share": 0.002109
+    },
+    {
+      "Name": "Telconet S.A (AS27947)",
+      "Value": 636916,
+      "Share": 0.002098
+    },
+    {
+      "Name": "Sky UK Limited (AS5607)",
+      "Value": 633647,
+      "Share": 0.002087
+    },
+    {
+      "Name": "V tal (AS8167)",
+      "Value": 622923,
+      "Share": 0.002052
+    },
+    {
+      "Name": "RAIN GROUP HOLDINGS (PTY) LTD (AS37105)",
+      "Value": 613982,
+      "Share": 0.002023
+    },
+    {
+      "Name": "Vodafone Net Iletisim Hizmetler AS (AS8386)",
+      "Value": 600588,
+      "Share": 0.001978
+    },
+    {
+      "Name": "Societe Francaise Du Radiotelephone - SFR SA (AS15557)",
+      "Value": 599119,
+      "Share": 0.001974
+    },
+    {
+      "Name": "Charter Communications LLC (AS20001)",
+      "Value": 591041,
+      "Share": 0.001947
+    },
+    {
+      "Name": "Desktop Sigmanet Comunicação Multimídia SA (AS28649)",
+      "Value": 589759,
+      "Share": 0.001943
+    },
+    {
+      "Name": "Z COM NETWORKS (AS152605)",
+      "Value": 579870,
+      "Share": 0.00191
+    },
+    {
+      "Name": "Charter Communications LLC (AS10796)",
+      "Value": 579446,
+      "Share": 0.001909
+    },
+    {
+      "Name": "Wancom (Pvt) Ltd. (AS136525)",
+      "Value": 577398,
+      "Share": 0.001902
+    },
+    {
+      "Name": "Telenor Pakistan (AS24499)",
+      "Value": 570993,
+      "Share": 0.001881
+    },
+    {
+      "Name": "Kar-Tel LLC (AS21299)",
+      "Value": 564784,
+      "Share": 0.001861
+    },
+    {
+      "Name": "Connect Communications (AS132165)",
+      "Value": 562634,
+      "Share": 0.001853
+    },
+    {
+      "Name": "IN CABLE INTERNET (PRIVATE) LIMITED (AS150750)",
+      "Value": 557662,
+      "Share": 0.001837
+    },
+    {
+      "Name": "SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom) (AS327934)",
+      "Value": 555195,
+      "Share": 0.001829
+    },
+    {
+      "Name": "PTML (AS56167)",
+      "Value": 553897,
+      "Share": 0.001825
+    },
+    {
+      "Name": "MTS PJSC (AS8359)",
+      "Value": 535633,
+      "Share": 0.001764
+    },
+    {
+      "Name": "Kar-Tel LLC (AS206026)",
+      "Value": 535475,
+      "Share": 0.001764
+    },
+    {
+      "Name": "TurkNet Iletisim Hizmetleri A.S. (AS12735)",
+      "Value": 534744,
+      "Share": 0.001762
+    },
+    {
+      "Name": "Tele2 Kazakhstan (AS48503)",
+      "Value": 531543,
+      "Share": 0.001751
+    },
+    {
+      "Name": "Cable & Wireless Panama (AS11556)",
+      "Value": 523964,
+      "Share": 0.001726
+    },
+    {
+      "Name": "Globe Telecom Inc. (AS132199)",
+      "Value": 512828,
+      "Share": 0.001689
+    },
+    {
+      "Name": "OVH SAS (AS16276)",
+      "Value": 505894,
+      "Share": 0.001667
+    },
+    {
+      "Name": "Aztelekom LLC (AS8814)",
+      "Value": 501328,
+      "Share": 0.001651
+    },
+    {
+      "Name": "UNIFIQUE TELECOMUNICACOES S/A (AS28343)",
+      "Value": 496966,
+      "Share": 0.001637
+    },
+    {
+      "Name": "FLOW (AS30689)",
+      "Value": 496370,
+      "Share": 0.001635
+    },
+    {
+      "Name": "Turksat Uydu Haberlesme Kablo TV ve Isletme A.S. (AS47524)",
+      "Value": 491875,
+      "Share": 0.00162
+    },
+    {
+      "Name": "ITC AS number (AS35753)",
+      "Value": 491801,
+      "Share": 0.00162
+    },
+    {
+      "Name": "Cablevision Systems Corp. (AS6128)",
+      "Value": 483966,
+      "Share": 0.001594
+    },
+    {
+      "Name": "INDOSAT Internet Network Provider (AS4761)",
+      "Value": 473462,
+      "Share": 0.00156
+    },
+    {
+      "Name": "Jordan Data Communications Company LLC (AS8376)",
+      "Value": 465458,
+      "Share": 0.001533
+    },
+    {
+      "Name": "Kcell JSC (AS29355)",
+      "Value": 463835,
+      "Share": 0.001528
+    },
+    {
+      "Name": "Scancom Limited (AS30986)",
+      "Value": 457661,
+      "Share": 0.001508
+    },
+    {
+      "Name": "Mobile Telecommunications Company K.S.C.P. (AS42961)",
+      "Value": 452690,
+      "Share": 0.001491
+    },
+    {
+      "Name": "Charter Communications LLC (AS11426)",
+      "Value": 443891,
+      "Share": 0.001462
+    },
+    {
+      "Name": "MTN NIGERIA Communication limited (AS29465)",
+      "Value": 441857,
+      "Share": 0.001456
+    },
+    {
+      "Name": "Trans World Enterprise Services (Private) Limited (AS138655)",
+      "Value": 439715,
+      "Share": 0.001449
+    },
+    {
+      "Name": "UFINET PANAMA S.A. (AS52468)",
+      "Value": 439016,
+      "Share": 0.001446
+    },
+    {
+      "Name": "WorldLink Communications Pvt Ltd (AS17501)",
+      "Value": 437685,
+      "Share": 0.001442
+    },
+    {
+      "Name": "Orange Burkina Faso (AS37577)",
+      "Value": 437456,
+      "Share": 0.001441
+    },
+    {
+      "Name": "BRISANET SERVICOS DE TELECOMUNICACOES S.A (AS28126)",
+      "Value": 432834,
+      "Share": 0.001426
+    },
+    {
+      "Name": "Rogers Communications Canada Inc. (AS812)",
+      "Value": 432738,
+      "Share": 0.001426
+    },
+    {
+      "Name": "Al Bahrainia al Urdunia Liltaknia Wa Alitisalat Plc. Co (AS9038)",
+      "Value": 427920,
+      "Share": 0.00141
+    },
+    {
+      "Name": "HKT Limited (AS4760)",
+      "Value": 415274,
+      "Share": 0.001368
+    },
+    {
+      "Name": "Orange Tunisie (AS37492)",
+      "Value": 413357,
+      "Share": 0.001362
+    },
+    {
+      "Name": "AFRIHOST SP (PTY) LTD (AS37611)",
+      "Value": 412288,
+      "Share": 0.001358
+    },
+    {
+      "Name": "Mobile Telecom-Service LLP (AS29555)",
+      "Value": 400376,
+      "Share": 0.001319
+    },
+    {
+      "Name": "SONATEL-AS Autonomous System (AS8346)",
+      "Value": 399105,
+      "Share": 0.001315
+    },
+    {
+      "Name": "Jordanian mobile phone services Ltd (AS48832)",
+      "Value": 399026,
+      "Share": 0.001314
+    },
+    {
+      "Name": "Telefónica Celular de Bolivia S.A. (AS27882)",
+      "Value": 393201,
+      "Share": 0.001295
+    },
+    {
+      "Name": "HERO TELECOMS (PTY) LTD (AS328471)",
+      "Value": 359816,
+      "Share": 0.001185
+    },
+    {
+      "Name": "Vodafone Limited (AS5378)",
+      "Value": 359532,
+      "Share": 0.001184
+    },
+    {
+      "Name": "High Speed For Internet Services L.L.C (AS216472)",
+      "Value": 356616,
+      "Share": 0.001175
+    },
+    {
+      "Name": "Hong Kong Broadband Network Ltd. (AS9269)",
+      "Value": 353938,
+      "Share": 0.001166
+    },
+    {
+      "Name": "U Mobile Sdn Bhd (AS38466)",
+      "Value": 352714,
+      "Share": 0.001162
+    },
+    {
+      "Name": "ALARES INTERNET S/A (AS28220)",
+      "Value": 349759,
+      "Share": 0.001152
+    },
+    {
+      "Name": "Vodafone Net Iletisim Hizmetler AS (AS15924)",
+      "Value": 349604,
+      "Share": 0.001152
+    },
+    {
+      "Name": "Turkcell A.S. (AS16135)",
+      "Value": 349309,
+      "Share": 0.001151
+    },
+    {
+      "Name": "Charter Communications LLC (AS11427)",
+      "Value": 343406,
+      "Share": 0.001131
+    },
+    {
+      "Name": "Telefonica Germany GmbH & Co.OHG (AS6805)",
+      "Value": 338518,
+      "Share": 0.001115
+    },
+    {
+      "Name": "EMPRESA NACIONAL DE TELECOMUNICACIONES SOCIEDAD ANONIMA (AS6568)",
+      "Value": 337878,
+      "Share": 0.001113
+    },
+    {
+      "Name": "Administracion Nacional de Telecomunicaciones (AS6057)",
+      "Value": 331697,
+      "Share": 0.001093
+    },
+    {
+      "Name": "\"AZERONLINE LTD\" JOINT ENTERPRISE (AS15723)",
+      "Value": 331031,
+      "Share": 0.00109
+    },
+    {
+      "Name": "STE PDN Internal AS (AS29256)",
+      "Value": 329464,
+      "Share": 0.001085
+    },
+    {
+      "Name": "Núcleo S.A. (AS27895)",
+      "Value": 328215,
+      "Share": 0.001081
+    },
+    {
+      "Name": "Uninet LLC (AS39232)",
+      "Value": 326303,
+      "Share": 0.001075
+    },
+    {
+      "Name": "Race Online Limited (AS63969)",
+      "Value": 320151,
+      "Share": 0.001055
+    },
+    {
+      "Name": "Advance Wireless Network (AS131445)",
+      "Value": 318789,
+      "Share": 0.00105
+    },
+    {
+      "Name": "FIBERISH (PVT) LTD (AS141342)",
+      "Value": 307926,
+      "Share": 0.001014
+    },
+    {
+      "Name": "Vodafone Data (AS24835)",
+      "Value": 301423,
+      "Share": 0.000993
+    },
+    {
+      "Name": "Shaw Communications (AS6327)",
+      "Value": 298404,
+      "Share": 0.000983
+    },
+    {
+      "Name": "Telecom Italia S.p.A. (AS3269)",
+      "Value": 298290,
+      "Share": 0.000983
+    },
+    {
+      "Name": "Corporación Telemic C.A. (AS21826)",
+      "Value": 292883,
+      "Share": 0.000965
+    },
+    {
+      "Name": "Vox Telecom Ltd (AS11845)",
+      "Value": 289640,
+      "Share": 0.000954
+    },
+    {
+      "Name": "Telecomms Remainco Limited (AS13285)",
+      "Value": 286387,
+      "Share": 0.000943
+    },
+    {
+      "Name": "TELUS Communications Inc. (AS852)",
+      "Value": 283461,
+      "Share": 0.000934
+    },
+    {
+      "Name": "FASTTEL BROADBAND (PRIVATE) LIMITED (AS150683)",
+      "Value": 280571,
+      "Share": 0.000924
+    },
+    {
+      "Name": "CMPak Limited (AS138423)",
+      "Value": 278226,
+      "Share": 0.000917
+    },
+    {
+      "Name": "Galaxy Broadband (AS139879)",
+      "Value": 274607,
+      "Share": 0.000905
+    },
+    {
+      "Name": "National WiMAX/IMS environment (AS38264)",
+      "Value": 273329,
+      "Share": 0.0009
+    },
+    {
+      "Name": "PJSC Moscow city telephone network (AS25513)",
+      "Value": 272000,
+      "Share": 0.000896
+    },
+    {
+      "Name": "Korea Telecom (AS4766)",
+      "Value": 270962,
+      "Share": 0.000893
+    },
+    {
+      "Name": "Digicon Telecommunication Ltd (AS137967)",
+      "Value": 266726,
+      "Share": 0.000879
+    },
+    {
+      "Name": "TTNet A.S. (AS47331)",
+      "Value": 265925,
+      "Share": 0.000876
+    },
+    {
+      "Name": "Orange Côte d'Ivoire (AS29571)",
+      "Value": 265084,
+      "Share": 0.000873
+    },
+    {
+      "Name": "JSC \"Ufanet\" (AS24955)",
+      "Value": 263178,
+      "Share": 0.000867
+    },
+    {
+      "Name": "ALGAR TELECOM S/A (AS53006)",
+      "Value": 261321,
+      "Share": 0.000861
+    },
+    {
+      "Name": "Compañía Dominicana de Teléfonos S. A. (AS6400)",
+      "Value": 260780,
+      "Share": 0.000859
+    },
+    {
+      "Name": "Real Future Company Limited (AS132618)",
+      "Value": 258859,
+      "Share": 0.000853
+    },
+    {
+      "Name": "Al Atheer Telecommunication-Iraq Co. Ltd. Incorporated in Cayman Islands (AS59588)",
+      "Value": 258081,
+      "Share": 0.00085
+    },
+    {
+      "Name": "BIZNET NETWORKS (AS17451)",
+      "Value": 255861,
+      "Share": 0.000843
+    },
+    {
+      "Name": "Al-Tair Al-Watani Company for General Trading, Agricultural Investments, Production and Distribution, Technical Services, Internet Services, Public Services, Information Technology and Software Ltd (AS208324)",
+      "Value": 255238,
+      "Share": 0.000841
+    },
+    {
+      "Name": "THUNDERNET, C.A. (AS272809)",
+      "Value": 255095,
+      "Share": 0.00084
+    },
+    {
+      "Name": "Intersvyaz-2 JSC (AS8369)",
+      "Value": 253207,
+      "Share": 0.000834
+    },
+    {
+      "Name": "Net Uno, C.A. (AS11562)",
+      "Value": 252928,
+      "Share": 0.000833
+    },
+    {
+      "Name": "Alfa Telecom CJSC (AS50223)",
+      "Value": 251818,
+      "Share": 0.00083
+    },
+    {
+      "Name": "Charter Communications LLC (AS33363)",
+      "Value": 250913,
+      "Share": 0.000827
+    },
+    {
+      "Name": "Pace Telecom and Brodcasting Private Limited (AS150371)",
+      "Value": 250200,
+      "Share": 0.000824
+    },
+    {
+      "Name": "RCN (AS6079)",
+      "Value": 247647,
+      "Share": 0.000816
+    },
+    {
+      "Name": "Aztelekom LLC (AS28787)",
+      "Value": 247433,
+      "Share": 0.000815
+    },
+    {
+      "Name": "Login.Me (Pvt) Ltd (AS131471)",
+      "Value": 245991,
+      "Share": 0.00081
+    },
+    {
+      "Name": "Ebone Network (PVT.) Limited (AS58895)",
+      "Value": 243441,
+      "Share": 0.000802
+    },
+    {
+      "Name": "PT XL Axiata Tbk (AS139994)",
+      "Value": 243215,
+      "Share": 0.000801
+    },
+    {
+      "Name": "PT XL Axiata (AS24203)",
+      "Value": 242207,
+      "Share": 0.000798
+    },
+    {
+      "Name": "NLS Kazakhstan LLC (AS200590)",
+      "Value": 240546,
+      "Share": 0.000792
+    },
+    {
+      "Name": "Vodacom (AS36994)",
+      "Value": 240095,
+      "Share": 0.000791
+    },
+    {
+      "Name": "GIGA MAIS FIBRA TELECOMUNICACOES S.A. (AS28210)",
+      "Value": 239937,
+      "Share": 0.00079
+    },
+    {
+      "Name": "Connect Communication (AS141031)",
+      "Value": 239371,
+      "Share": 0.000789
+    },
+    {
+      "Name": "1&1 Versatel GmbH (AS8881)",
+      "Value": 238981,
+      "Share": 0.000787
+    },
+    {
+      "Name": "BRASIL TECPAR | AMIGO | AVATO (AS262907)",
+      "Value": 237255,
+      "Share": 0.000782
+    },
+    {
+      "Name": "TUFA Telecommunication (PVT) LTD. (AS139088)",
+      "Value": 235944,
+      "Share": 0.000777
+    },
+    {
+      "Name": "ASIACELL COMMUNICATIONS PJSC (AS51684)",
+      "Value": 233458,
+      "Share": 0.000769
+    },
+    {
+      "Name": "Airtel Networks Kenya Limited (AS36926)",
+      "Value": 232041,
+      "Share": 0.000764
+    },
+    {
+      "Name": "Nepal Telecommunications Corporation, Internet Services, (AS23752)",
+      "Value": 231401,
+      "Share": 0.000762
+    },
+    {
+      "Name": "CJSC SAIMA TELECOM (AS29061)",
+      "Value": 231006,
+      "Share": 0.000761
+    },
+    {
+      "Name": "CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP (AS28006)",
+      "Value": 228726,
+      "Share": 0.000753
+    },
+    {
+      "Name": "Univision LLC (AS17882)",
+      "Value": 226879,
+      "Share": 0.000747
+    },
+    {
+      "Name": "CenturyLink Communications, LLC (AS209)",
+      "Value": 226478,
+      "Share": 0.000746
+    },
+    {
+      "Name": "Hala Al Rafidain Company for Communications and Internet LTD. (AS58322)",
+      "Value": 226443,
+      "Share": 0.000746
+    },
+    {
+      "Name": "Antaranga Dot Com Ltd (AS132298)",
+      "Value": 222664,
+      "Share": 0.000734
+    },
+    {
+      "Name": "Magticom Ltd. (AS16010)",
+      "Value": 220114,
+      "Share": 0.000725
+    },
+    {
+      "Name": "Telkom SA Ltd. (AS37457)",
+      "Value": 217842,
+      "Share": 0.000718
+    },
+    {
+      "Name": "Netplus Broadband Services Private Limited (AS133661)",
+      "Value": 217781,
+      "Share": 0.000717
+    },
+    {
+      "Name": "Digicel Jamaica (AS33576)",
+      "Value": 216730,
+      "Share": 0.000714
+    },
+    {
+      "Name": "SADV (Pty) Ltd (AS37049)",
+      "Value": 216560,
+      "Share": 0.000713
+    },
+    {
+      "Name": "PT INDONESIA COMNETS PLUS (AS9341)",
+      "Value": 214942,
+      "Share": 0.000708
+    },
+    {
+      "Name": "SERVICIOS DE TELECOMUNICACIONES SETEL S.A. (XTRIM EC) (AS14522)",
+      "Value": 212347,
+      "Share": 0.0007
+    },
+    {
+      "Name": "TIM S/A (AS26615)",
+      "Value": 212086,
+      "Share": 0.000699
+    },
+    {
+      "Name": "WIND TRE S.P.A. (AS1267)",
+      "Value": 211625,
+      "Share": 0.000697
+    },
+    {
+      "Name": "Trans World Enterprise Services (Private) Limited (AS135407)",
+      "Value": 211116,
+      "Share": 0.000695
+    },
+    {
+      "Name": "Jordan Telecommunications PSC (AS8697)",
+      "Value": 210976,
+      "Share": 0.000695
+    },
+    {
+      "Name": "DISH MEDIA NETWORK PUBLIC LIMITED (AS139922)",
+      "Value": 210112,
+      "Share": 0.000692
+    },
+    {
+      "Name": "Charter Communications LLC (AS11351)",
+      "Value": 209811,
+      "Share": 0.000691
+    },
+    {
+      "Name": "NATIONAL MOBILE TELECOMMUNICATIONS COMPANY K.S.C.P. (AS29357)",
+      "Value": 209230,
+      "Share": 0.000689
+    },
+    {
+      "Name": "ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE. (AS38623)",
+      "Value": 209213,
+      "Share": 0.000689
+    },
+    {
+      "Name": "CANTV Servicios, Venezuela (AS8048)",
+      "Value": 208598,
+      "Share": 0.000687
+    },
+    {
+      "Name": "CORPORACION FIBEX TELECOM, C.A. (AS264628)",
+      "Value": 206993,
+      "Share": 0.000682
+    },
+    {
+      "Name": "Videotron Ltee (AS5769)",
+      "Value": 206388,
+      "Share": 0.00068
+    },
+    {
+      "Name": "IX Peering for JAZZWORLD PAKISTAN LIMITED and Link Direct International. (AS58470)",
+      "Value": 205571,
+      "Share": 0.000677
+    },
+    {
+      "Name": "Digicel Trinidad and Tobago Ltd. (AS27800)",
+      "Value": 205355,
+      "Share": 0.000676
+    },
+    {
+      "Name": "DITO TELECOMMUNITY CORP. (AS139831)",
+      "Value": 202324,
+      "Share": 0.000667
+    },
+    {
+      "Name": "VIGINET C.A (AS263703)",
+      "Value": 201870,
+      "Share": 0.000665
+    },
+    {
+      "Name": "Viettel Corporation (AS24086)",
+      "Value": 200473,
+      "Share": 0.00066
+    },
+    {
+      "Name": "Google Fiber Inc. (AS16591)",
+      "Value": 199846,
+      "Share": 0.000658
+    },
+    {
+      "Name": "SUPER CELL NETWORK FOR INTERNET SERVICES LTD (AS209193)",
+      "Value": 198455,
+      "Share": 0.000654
+    },
+    {
+      "Name": "BEYON B.S.C. (AS5416)",
+      "Value": 198447,
+      "Share": 0.000654
+    },
+    {
+      "Name": "Airtel Networks Limited (AS36873)",
+      "Value": 196806,
+      "Share": 0.000648
+    },
+    {
+      "Name": "MOBIFONE Corporation (AS131429)",
+      "Value": 195544,
+      "Share": 0.000644
+    },
+    {
+      "Name": "RailTel Corporation of India Ltd (AS24186)",
+      "Value": 195072,
+      "Share": 0.000643
+    },
+    {
+      "Name": "PJSC MegaFon (AS12714)",
+      "Value": 193518,
+      "Share": 0.000637
+    },
+    {
+      "Name": "TTNET (AS9930)",
+      "Value": 192676,
+      "Share": 0.000635
+    },
+    {
+      "Name": "Windstream Communications LLC (AS7029)",
+      "Value": 191697,
+      "Share": 0.000631
+    },
+    {
+      "Name": "PJSC MegaFon (AS31133)",
+      "Value": 190788,
+      "Share": 0.000628
+    },
+    {
+      "Name": "Columbus Networks USA, Inc. (AS23520)",
+      "Value": 190580,
+      "Share": 0.000628
+    },
+    {
+      "Name": "3S INF (AS37671)",
+      "Value": 189946,
+      "Share": 0.000626
+    },
+    {
+      "Name": "PT. Cyberindo Aditama (AS135478)",
+      "Value": 189058,
+      "Share": 0.000623
+    },
+    {
+      "Name": "Gujarat Telelink Pvt Ltd (AS45916)",
+      "Value": 187188,
+      "Share": 0.000617
+    },
+    {
+      "Name": "PLAY BROADBAND (PRIVATE) LIMITED (AS151330)",
+      "Value": 184722,
+      "Share": 0.000609
+    },
+    {
+      "Name": "SEMPRE TELECOMUNICACOES LTDA (AS28198)",
+      "Value": 184120,
+      "Share": 0.000607
+    },
+    {
+      "Name": "S. B Link Network (AS134489)",
+      "Value": 183745,
+      "Share": 0.000605
+    },
+    {
+      "Name": "Al-Tair Al-Watani Company for General Trading, Agricultural Investments, Production and Distribution, Technical Services, Internet Services, Public Services, Information Technology and Software Ltd (AS202651)",
+      "Value": 182096,
+      "Share": 0.0006
+    },
+    {
+      "Name": "Brightspeed (AS19901)",
+      "Value": 180035,
+      "Share": 0.000593
+    },
+    {
+      "Name": "Millenicom Telekomunikasyon Hizmetleri Anonim Sirketi (AS34296)",
+      "Value": 178864,
+      "Share": 0.000589
+    },
+    {
+      "Name": "OJSC National Cable Networks (AS42610)",
+      "Value": 178549,
+      "Share": 0.000588
+    },
+    {
+      "Name": "Al-Jazeera Al-Arabiya Company for Communication and Internet LTD (AS198589)",
+      "Value": 178081,
+      "Share": 0.000587
+    },
+    {
+      "Name": "GOKNET iletisim A.S. (AS201411)",
+      "Value": 177846,
+      "Share": 0.000586
+    },
+    {
+      "Name": "Kurdistan Net Company for Computer and Internet Ltd. (AS206206)",
+      "Value": 177369,
+      "Share": 0.000584
+    },
+    {
+      "Name": "Eliana Vanessa Morocho Oña (AS263238)",
+      "Value": 177046,
+      "Share": 0.000583
+    },
+    {
+      "Name": "ComClark Network & Technology Corp (AS56207)",
+      "Value": 176220,
+      "Share": 0.000581
+    },
+    {
+      "Name": "PUNTONET S.A. (AS22724)",
+      "Value": 175101,
+      "Share": 0.000577
+    },
+    {
+      "Name": "Charter Communications LLC (AS12271)",
+      "Value": 174394,
+      "Share": 0.000574
+    },
+    {
+      "Name": "Hot-Net internet services Ltd. (AS12849)",
+      "Value": 174234,
+      "Share": 0.000574
+    }
+  ]
+}
